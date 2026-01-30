@@ -1,0 +1,1 @@
+Yapay zeka modelini kullanarak C/C++ kodlarındaki bellek taşması (BOF) açıklarını tespit eden bir Statik Analiz Aracı (Python, OpenAI API, LangChain)
